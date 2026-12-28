@@ -1,0 +1,11 @@
+{
+  "name": "mineral-dashboard",
+  "private": true,
+  "description": "금속 시세 종합 대시보드 (테스트 전용 패키지, 배포에는 쓰이지 않음)",
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
